@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explora el menú Dunkin’ y arma tu pedido de demostración.">
+<title>Dunkin’ México · Tu día sabe mejor</title>
+<link rel="stylesheet" href="styles.css">
+<script src="catalogo.js" defer></script><script src="app.js" defer></script>
+</head>
+<body id="inicio">
+<a class="skip" href="#menu">Saltar al menú</a>
+<header class="top">
+ <div class="header-inner">
+  <a class="logo" href="#inicio" aria-label="Dunkin’, inicio">DUNKIN<span>’</span></a>
+  <button class="icon hamburger" id="hamburger" aria-label="Abrir navegación" aria-expanded="false" aria-controls="nav"><svg><use href="#i-menu"/></svg></button>
+  <nav id="nav" aria-label="Navegación principal"><a href="#inicio">Inicio</a><a href="#menu">Menú</a><a href="#promos">Promociones</a><a href="#sucursales">Sucursales</a></nav>
+  <div class="actions"><button class="icon account" data-open="account" aria-label="Mi cuenta" title="Mi cuenta"><svg><use href="#i-user"/></svg></button><button class="icon basket" data-open="cart" aria-label="Carrito"><svg><use href="#i-bag"/></svg><span data-count>0</span></button><a class="btn primary header-order" href="#menu">Ordena ahora</a></div>
+ </div>
+</header>
+<main>
+ <section class="hero" aria-labelledby="hero-title">
+  <div class="hero-inner">
+   <div class="hero-copy"><p class="eyebrow"><span></span> CAFÉ, DONAS Y BUEN HUMOR</p><h1 id="hero-title">Tu día sabe<br>mejor con<br><em>Dunkin’.</em></h1><p class="hero-description">Un café, algo dulce y toda la energía para continuar tu día.</p><div class="hero-actions"><a class="btn primary" href="#menu" data-order>Ordena ahora</a><a class="btn outline" href="#menu">Explora el menú</a></div></div>
+   <div class="hero-art">
+    <div class="hero-disc"></div><div class="hero-ring"></div>
+    <img class="hero-donut" src="assets/fresa.webp" alt="Dona de fresa con chispas de colores" fetchpriority="high">
+    <img class="hero-coffee" src="assets/helado.webp" alt="Vaso de café helado Dunkin’ con hielo" fetchpriority="high">
+    <img class="hero-glaze" src="assets/glaseada.webp" alt="" fetchpriority="high">
+    <span class="spark spark-a" aria-hidden="true">✦</span><span class="spark spark-b" aria-hidden="true">✦</span>
+    <span class="sticker" aria-hidden="true">SÍ A LOS<br>ANTOJOS<span>✦</span></span>
+   </div>
+  </div>
+ </section>
+ <div class="ticker" aria-hidden="true"><div><span>CAFÉ HELADO ✦ DONAS RECIÉN HECHAS ✦ TU PAUSA FELIZ ✦ CAFÉ HELADO ✦ DONAS RECIÉN HECHAS ✦ TU PAUSA FELIZ ✦ </span><span>CAFÉ HELADO ✦ DONAS RECIÉN HECHAS ✦ TU PAUSA FELIZ ✦ CAFÉ HELADO ✦ DONAS RECIÉN HECHAS ✦ TU PAUSA FELIZ ✦ </span></div></div>
+ <section class="menu-section wrap" id="menu" aria-labelledby="menu-title">
+  <div class="section-head"><div><p class="eyebrow"><span></span> EL MENÚ</p><h2 id="menu-title">¿Qué se te antoja?</h2></div><label class="search"><svg aria-hidden="true"><use href="#i-search"/></svg><input id="search" type="search" placeholder="Busca en el menú" aria-label="Buscar en el menú"></label></div>
+  <div class="category-shell"><div class="categories" id="categories" role="group" aria-label="Filtrar por categoría"></div></div>
+  <div class="section-head product-head"><div><h3 id="product-title">Tus favoritos de siempre</h3><p>Precios de demostración en MXN · Imágenes ilustrativas</p></div><button class="btn outline" id="fav-toggle" aria-pressed="false"><svg aria-hidden="true"><use href="#i-heart"/></svg> Favoritos</button></div>
+  <p id="results" class="sr" role="status"></p><div id="products" class="products"></div>
+ </section>
+ <section class="promos" id="promos"><div class="wrap"><div class="section-head"><div><p class="eyebrow"><span></span> PROMOCIONES DE DEMOSTRACIÓN</p><h2>Doble antojo.</h2></div><div class="carousel-controls"><button class="icon" id="prev" aria-label="Promoción anterior">‹</button><button class="icon" id="next" aria-label="Siguiente promoción">›</button></div></div><div class="promo-track" id="promo-track" tabindex="0" aria-label="Carrusel de promociones"></div></div></section>
+ <section class="locations wrap" id="sucursales"><div><p class="eyebrow"><span></span> SUCURSALES DE DEMOSTRACIÓN</p><h2>Tu pausa,<br>más cerca.</h2><p>Prueba la búsqueda con una ciudad, colonia o código postal. Las ubicaciones son ficticias.</p></div><div><label for="location-search">Busca una ubicación</label><div class="search"><svg aria-hidden="true"><use href="#i-search"/></svg><input id="location-search" type="search" placeholder="Ej. Coyoacán o 04000"></div><div id="location-results" aria-live="polite"></div></div></section>
+</main>
+<footer><div class="wrap foot"><a class="logo" href="#inicio" aria-label="Dunkin’, inicio">DUNKIN<span>’</span></a><nav aria-label="Navegación secundaria"><a href="#menu">Menú</a><a href="#promos">Promociones</a><a href="#sucursales">Sucursales</a><a href="https://www.dunkindonuts.com/en/about/contact-us">Contacto oficial</a><a href="https://www.instagram.com/dunkin/">Instagram</a><button data-open="privacy">Privacidad</button><button data-open="terms">Términos</button></nav><small>Proyecto conceptual de demostración · México</small></div></footer>
+<nav class="mobile-bar" aria-label="Accesos rápidos"><a href="#inicio"><svg aria-hidden="true"><use href="#i-home"/></svg>Inicio</a><a href="#menu" data-order><svg aria-hidden="true"><use href="#i-menu"/></svg>Menú</a><button id="mobile-fav"><svg aria-hidden="true"><use href="#i-heart"/></svg>Favoritos</button><button data-open="cart"><svg aria-hidden="true"><use href="#i-bag"/></svg><span data-count>0</span>Carrito</button></nav>
+<dialog id="dialog" aria-labelledby="dialog-title"><div class="dialog-inner"><button class="icon close" id="close" aria-label="Cerrar">×</button><div id="dialog-body"></div></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg"><symbol id="i-bag" viewBox="0 0 24 24"><path d="M4 8h16l1 13H3L4 8zM8 9V6a4 4 0 0 1 8 0v3"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 6 0 0 1 16 0v2"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5 4.2 13a5 5 0 1 1 7.8-6 5 5 0 1 1 7.8 6Z"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10l9-7 9 7v10h-6v-6H9v6H3z"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol></svg>
+</body></html>

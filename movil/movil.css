@@ -1,0 +1,69 @@
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+body{display:grid;place-items:center;padding:0;background:#f4e1d6}
+.phone{position:relative;isolation:isolate;display:grid;grid-template-rows:auto minmax(0,1fr) auto;width:min(100%,390px);height:min(100%,844px);height:min(100dvh,844px);overflow:hidden;background:var(--paper);box-shadow:0 15px 70px #512d2040}
+[hidden]{display:none!important}
+#viewport{overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;min-width:0;outline-offset:-4px}
+#viewport:focus{outline:none}
+.top{position:relative;height:60px}
+.header-inner{width:calc(100% - 24px);justify-content:start;gap:2px}
+.logo{font-size:2.15rem}
+.actions{margin-left:auto;gap:2px}
+.header-order,.top .basket{display:none}
+.hamburger{display:inline-flex;order:2}
+.top nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);padding:8px 16px 14px;border-bottom:1px solid var(--line);box-shadow:0 13px 20px #512d2020}
+.top nav.open{display:grid;gap:0;max-height:calc(100dvh - 130px);overflow:auto}
+.top nav a{display:flex;align-items:center;gap:12px;min-height:46px;padding:8px 4px}
+.top nav svg{width:20px}
+.mobile-bar{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:4px 6px max(4px,env(safe-area-inset-bottom));background:#fffaf3;border-top:1px solid var(--line)}
+.mobile-bar a{position:relative;display:grid;place-content:center;justify-items:center;gap:2px;min-height:52px;border-radius:13px;font-size:.67rem;font-weight:850}
+.mobile-bar a[aria-current=page]{background:#fce2ee;color:var(--darkpink)}
+.mobile-bar [data-count]{right:calc(50% - 22px)}
+.wrap,.hero-inner{width:92%}
+.hero-inner{display:grid;grid-template-columns:1fr;min-height:0}
+.hero-copy{padding:31px 0 0}
+.hero h1{font-size:clamp(2.95rem,14vw,3.75rem)}
+.hero-description{font-size:1rem;margin:15px 0 17px}
+.hero-actions .btn{padding-inline:13px;font-size:.91rem}
+.hero-art{height:270px;min-height:0;width:100%;margin:auto;transform:none}
+.hero-disc{inset:10% 3% 8% 3%}
+.hero-ring{top:4%;left:12%;width:71%}
+.spark{font-size:2.9rem}
+.sticker{width:84px;font-size:.73rem;right:6%;top:14%}
+.ticker{font-size:.9rem}
+.home-shortcuts{padding:23px 0 26px;display:grid;gap:8px}
+.home-shortcuts a{display:flex;align-items:center;justify-content:flex-start;gap:11px;width:100%;padding:10px 14px;background:white;border:1px solid var(--line);border-radius:14px;font-weight:800}
+.menu-section,.promos,.locations{padding-block:31px}
+.eyebrow{font-size:.71rem;letter-spacing:.085em}
+h2{font-size:2.7rem}
+h3{font-size:1.8rem}
+.section-head{align-items:start;gap:10px}
+.menu-section>.section-head:first-child{flex-direction:column;gap:17px}
+.menu-section>.section-head .search{width:100%}
+.product-head{margin-top:25px}
+.product-head .btn{padding-inline:9px;font-size:.8rem}
+.product-head .btn svg{width:16px}
+.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.product{border-radius:17px}
+.product-copy{padding:11px}
+.product h4{font-size:1.1rem}
+.product-bottom strong{font-size:.9rem}
+.product-bottom .icon,.heart{width:44px;min-height:44px}
+.tag{font-size:.55rem;padding:5px}
+.promo-track{grid-auto-columns:88%}
+.promo{padding:17px}
+.promo-copy h3{font-size:1.65rem}
+.locations{grid-template-columns:1fr;gap:24px}
+footer[data-screen=info]{min-height:100%;padding:31px 0;background:var(--paper);color:var(--brown)}
+.info-head p:last-child{margin:16px 0 21px}
+.foot .logo{color:#bc3d07}
+.foot .logo span{color:var(--pink)}
+.detail-screen{width:100%;min-width:0}
+.dialog-inner{padding:17px 15px 25px}
+.dialog-inner h2{padding:0;font-size:2.35rem}
+.detail-media{height:180px}
+.back-button{display:inline-flex;align-items:center;gap:7px;border:0;border-radius:30px;background:#fce2ee;color:var(--darkpink);min-height:44px;padding:0 13px;font-weight:800;margin-bottom:16px}
+.cart-row .icon{min-width:44px}
+.line{flex-wrap:wrap}
+#toast{position:absolute;bottom:70px;right:12px;max-width:calc(100% - 24px)}
+@media(min-width:420px) and (min-height:880px){.phone{border-radius:28px}}
+@media(max-width:340px){.hero h1{font-size:2.9rem}.hero-art{height:238px}.hero-actions .btn{padding-inline:11px}.product-head h3{font-size:1.55rem}.promo-form .btn{padding-inline:12px}}
